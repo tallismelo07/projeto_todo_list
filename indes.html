@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Done & Dusted</title>
+
+  <!-- Fonte Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="right-header">
+      <h1 class="brand">Done &amp; Dusted</h1>
+    </div>
+  </header>
+
+  <main class="container" id="main_container">
+    <section class="today">
+      <h2>Hoje</h2>
+
+      <form class="task-form" action="#" onsubmit="return false;">
+        <input type="text" id="taskText" placeholder="Digite a tarefa" />
+        <input type="datetime-local" id="taskDate" />
+        <button class="btn-send" id="enviar">Enviar</button>
+      </form>
+
+      <ul class="task-list">
+        <li class="task-item">
+          <label>
+            <!-- <input type="checkbox" name="done" id="checkboxV" /> -->
+            <span class="task-text"></span>
+          </label>
+
+          <div class="meta">
+            <span class="time"></span>
+            <span class="dot"></span>
+            <span class="date"></span>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
